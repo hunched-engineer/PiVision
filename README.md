@@ -24,7 +24,7 @@ PiVision — экспериментальный DIY-проект носимых 
 
 Используемое "железо":
 - Raspberry Pi 3;
-- Raspberry Pi Camera Module 3 / 3 Wide на ваш выбор(статус: не определено);
+- Raspberry Pi Camera Module 3 / 3 Wide либо Camera Module 2(код будет для camera 3) на ваш выбор;
 - 2" IPS LCD Display (SPI);
 - Powerbank 5V;
 - Самодельная оправа и крепления / купленное на маркетплейсах;
@@ -46,8 +46,3 @@ src/
  ├── camera.py    # Работа с камерой
  ├── display.py   # Вывод изображения на экран
  └── hud.py       # HUD-интерфейс
-
- ---
-
-PiVision:
-DIY project by a young developer - huched_engineer
